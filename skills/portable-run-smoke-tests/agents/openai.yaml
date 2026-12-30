@@ -1,0 +1,4 @@
+interface:
+  display_name: "冒烟测试"
+  short_description: "根据仓库现有测试入口选择最小有效回归范围并复测修改，支持跨项目使用。"
+  default_prompt: "请使用 $portable-run-smoke-tests 按这次改动运行适用的冒烟测试。"

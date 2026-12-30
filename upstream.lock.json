@@ -1,0 +1,20 @@
+{
+  "commit": "af458a9b16b38f5777f6961c27cd628910380dfa",
+  "files": {
+    "agent-compatibility/agents/compatibility-scan-review.md": "4ce59d99d3d882b8768abec5ff839dfe7ec055218507b49e8b89b76c94b40693",
+    "agent-compatibility/agents/docs-reliability-review.md": "a0bb33ebc679b0ee0030580924c9d9915632af5e6fb41f6066346f2b688d48e8",
+    "agent-compatibility/agents/startup-review.md": "4e713f4dac1997febf48c1a5bdab96e2a4454f7062fed3a0e1142b8d4cfefd36",
+    "agent-compatibility/agents/validation-review.md": "38612d157dfd443955f2541248bf4b19fae1f50ee7e9fca0ab53c2f7060ce5cd",
+    "agent-compatibility/skills/check-agent-compatibility/SKILL.md": "2391a06aec1bfb475690a9c386207e009090e35c624b5ca6cace3ea4c6705970",
+    "cli-for-agent/skills/cli-for-agents/SKILL.md": "1cddd028d24ece48cd538fc1d84e49f5922dc8d04ee88caf12666b0557575e09",
+    "continual-learning/agents/agents-memory-updater.md": "93dfb244f173e2240d8d6bffe4870a647d1da27d402b8de83197e3e2b471527d",
+    "continual-learning/skills/continual-learning/SKILL.md": "f627f733a33879b63523da7e92c8b33e6086df42a49a8139a87d1c21e7bd9b16",
+    "cursor-team-kit/skills/check-compiler-errors/SKILL.md": "1ad76beccd581fc285199334709e0a37cdc2f76e5d0d33c90e1dc21905518004",
+    "cursor-team-kit/skills/fix-ci/SKILL.md": "925f8c3e11de8bcc0cd015ec907f4d00b12cde6714246554ed3a52e096536522",
+    "cursor-team-kit/skills/run-smoke-tests/SKILL.md": "848c9f34af50f8a0edecbdc239707b694f5f9ac497c61b5907f2bf0caa1372fb",
+    "cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md": "7faca08b51b643b2ddd0836f92af15574444024685dcc1e677dbbb39ae8c9e8f",
+    "cursor-team-kit/skills/verify-this/SKILL.md": "c1c7b27c1133085bd3409c601ea12b6e6f61b4b23debcd52bc248fc01907e7de",
+    "docs-canvas/skills/docs-canvas/SKILL.md": "6b38908f9ab810c72f1d85b7f104520c91ee04f3b4fb84a4352c83be15a60b1d"
+  },
+  "origin": "https://github.com/cursor/plugins.git"
+}

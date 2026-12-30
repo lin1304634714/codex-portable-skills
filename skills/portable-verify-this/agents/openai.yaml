@@ -1,0 +1,4 @@
+interface:
+  display_name: "证据核验"
+  short_description: "以一致环境下的可复现基线和观测结果核实行为或修复声明，支持跨项目使用。"
+  default_prompt: "请使用 $portable-verify-this 核实这次修改是否解决了原问题。"

@@ -1,0 +1,7 @@
+interface:
+  display_name: "项目经验"
+  short_description: "按用户指定的材料提炼长期偏好和稳定工程事实并按需维护项目说明，支持跨项目使用。"
+  default_prompt: "请使用 $portable-continual-learning 整理指定资料中的可复用工程经验。"
+
+policy:
+  allow_implicit_invocation: false

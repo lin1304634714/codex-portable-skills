@@ -1,0 +1,7 @@
+interface:
+  display_name: "持续集成修复"
+  short_description: "基于指定的失败日志或拉取请求定位持续集成失败并在本地复测，支持跨项目使用。"
+  default_prompt: "请使用 $portable-fix-ci 定位失败的 CI 检查并验证本地修复。"
+
+policy:
+  allow_implicit_invocation: false

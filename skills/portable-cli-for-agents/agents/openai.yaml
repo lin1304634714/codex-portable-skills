@@ -1,0 +1,4 @@
+interface:
+  display_name: "命令行设计"
+  short_description: "设计或复核适合脚本与开发助手调用的命令行接口，支持跨项目使用。"
+  default_prompt: "请使用 $portable-cli-for-agents 检查这个命令行的自动化使用体验。"

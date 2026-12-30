@@ -1,0 +1,4 @@
+interface:
+  display_name: "可导航文档"
+  short_description: "把源码和资料整理为带交叉引用的文档、图表或离线交互页面，支持跨项目使用。"
+  default_prompt: "请使用 $portable-docs-canvas 为这份工程制作可导航的架构文档。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "编译诊断"
+  short_description: "定位构建与类型检查中的首个错误并按相同配置复测，支持跨项目使用。"
+  default_prompt: "请使用 $portable-check-compiler-errors 找出构建失败的首个原因并验证修复。"
